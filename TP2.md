@@ -28,12 +28,12 @@ nmap -sV -p6379 -oN ~/tp2-traces/scan-redis.txt 172.21.0.13
 ``` 
 <img width="771" height="212" alt="image" src="https://github.com/user-attachments/assets/83dd3c0a-851e-40c6-b262-f0125e266294" />
 
-```
 
 SNMP utilise UDP. Comparez le scan TCP et celui-ci sur la cible correspondante :
  
 ```
 sudo nmap -sU -sV -p161 172.22.0.14
+
 ```
 <img width="837" height="217" alt="image" src="https://github.com/user-attachments/assets/a26fef81-4c2b-4484-ab98-da8c67fdd7f5" />
 
@@ -46,3 +46,17 @@ Sur la même cible et les mêmes ports, comparez SYN et TCP connect :
 sudo nmap -sS -p22,80 172.21.0.11
 nmap -sT -p22,80 172.21.0.11
 ```
+
+<img width="816" height="385" alt="image" src="https://github.com/user-attachments/assets/82777c51-6855-47dc-b604-8195fdd597d3" />
+
+### 1d — Un script pour une question précise
+
+```
+nmap -sC 172.21.0.10,11
+nmap -p6379 --script redis-info 172.21.0.13
+```
+
+<img width="800" height="627" alt="image" src="https://github.com/user-attachments/assets/745df127-4860-4e4b-8e36-a056453569be" />
+
+<img width="738" height="468" alt="image" src="https://github.com/user-attachments/assets/91205be4-9795-46f7-ae92-7bc4edee37bb" />
+
