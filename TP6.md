@@ -14,4 +14,3 @@ mission 3
 
 
 
-quand la cible repond à l'attaquant, ça veux dire que le port est ouvert et aussi dispo en tcp, c'est donc une entrée potentiel pour l'attaquant.
